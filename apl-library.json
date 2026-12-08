@@ -1,0 +1,20 @@
+{
+  "name": "flowgate",
+  "package": "flowgate",
+  "version": "1.0.0",
+  "title": "مكتبة flowgate — مكتبة flowgate للغة APL للغة APL",
+  "description": "مكتبة flowgate للغة APL. كلمات عربية للغة APL تلف حزمة flowgate.",
+  "entry": "flowgate_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "flowgate"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "flowgate"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-flowgate"
+}
